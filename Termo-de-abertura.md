@@ -1,5 +1,3 @@
-# Termo de abertura do projeto
-
 ## Titulo e descrição do projeto
 O projeto é constituído de uma plataforma web para locação e controle de veículos, tanto para clientes quanto para o locador.
 
