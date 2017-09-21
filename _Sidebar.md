@@ -3,12 +3,12 @@
 * [Home](../wiki)
 ***
 #### Gestão
-* [Termo de abertura](../termo-de-abertura)
-* [Gerência de Config.](../gerência-de-configuração)
-* [Cronograma](../cronograma)
+* [Termo de abertura](../wiki/termo-de-abertura)
+* [Gerência de Config.](../wiki/gerência-de-configuração)
+* [Cronograma](../wiki/cronograma)
 ***
 #### Análise
-* [Requisitos](../especificação-de-requisitos)
+* [Requisitos](../wiki/especificação-de-requisitos)
 * [Em construção](../wiki)
 ***
 #### Projeto
