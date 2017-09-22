@@ -10,6 +10,6 @@ O projeto é definido com uma aplicação web que serve para auxiliar o aluguel 
 | ------|:-------------:| --------------:|
 |   1   | Codificação componentes | O código adere aos padrões determinados de código e nomes  |
 |   2   | Revisão por pares      | O código foi revisado por pelo menos um integrante do time não envolvido na sua construção |
-|   3   | Rodar testes | O relatório de testes deve demonstrar que 100% dos testes passaram |
+|   3   | Rodar testes | O relatório de testes deve demonstrar que 100% dos testes unitários passaram |
 |   4   | Fazer build no shippable | Shippable retorna sucesso após a build do projeto |
 |   5   | Aceitação do PO | O PO aceita a forma como a User Story foi implementada |
