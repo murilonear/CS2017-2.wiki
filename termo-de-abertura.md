@@ -34,7 +34,7 @@ São beneficiados pelo produto os integrantes da equipe que o utilizaram como ba
 ### Entregas e cronograma
 O produto será entregue ao final de cada sprint, e o produto entregue deve ser um documento ou executável que aprimore o produto e facilite sua entrega e que gere valor ao produto. 
 
-O cronograma em si está detalhado em sua própria página: [Link](/wiki/cronograma)
+O cronograma em si está detalhado em sua própria página: [Link](murilonear/CS2017-2/wiki/cronograma)
 
 ### Recursos pré-designados
 O projeto se baseara na metodologia ágil Scrum, e suas entregas são mediantes aos sprint’s que serão executados com supervisão do professor.
