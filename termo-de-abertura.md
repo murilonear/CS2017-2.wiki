@@ -1,6 +1,6 @@
+O termo de abertura tem como objetivo formalizar o início do projeto, ele detalha tópico importantes para a tomada de decisão como os principais responsáveis, requisitos iniciais, premissas e restrições. 
 ## Titulo e descrição do projeto
 O projeto é constituído de uma plataforma web para locação e controle de veículos, tanto para clientes quanto para o locador.
-
 Será entregue uma plataforma web contendo interfaces para cliente e para funcionários de forma a conseguir executar locação de carros de forma segura e simples.
 
 O diferencial do produto é sua facilidade para locação de ambas as partes e uma disponibilidade web.
