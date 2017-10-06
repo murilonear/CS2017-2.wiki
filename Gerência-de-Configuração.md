@@ -12,6 +12,15 @@
 
 ## Ferramentas
 
+| Ferramenta | Versão | Descrição |
+|:----------:|:------:|-----------|
+| Github     |   API v3     |    Ferramenta de gerenciamento de repositório   |
+| Shippable  |    -     |    Ferramenta de integração contínua       |
+| Trello     |    -    |     Ferramenta para auxílio de acompanhamento das atividades      |
+| Whatsapp   |    -    |     Ferramenta de comunicação      |
+
+
+
 
 
 
