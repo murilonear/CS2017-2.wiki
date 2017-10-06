@@ -31,5 +31,3 @@
 | Express.js | v4.16.1 |           |
 | JavaScript | ES7     |           |
 | Node.js    | 8.5.0   |           |
-|            |         |           |
-
