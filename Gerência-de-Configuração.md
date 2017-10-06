@@ -24,4 +24,12 @@
 
 
 
-## Linguagens e Frameworks
+## Linguagens e Framework
+
+|   Recurso  | Versão  | Descrição |
+|:----------:|---------|-----------|
+| Express.js | v4.16.1 |           |
+| JavaScript | ES7     |           |
+| Node.js    | 8.5.0   |           |
+|            |         |           |
+
