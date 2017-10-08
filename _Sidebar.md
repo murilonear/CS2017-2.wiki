@@ -9,7 +9,6 @@
 ***
 #### Análise
 * [Requisitos](../wiki/especificação-de-requisitos)
-* [Em construção](../wiki)
 ***
 #### Projeto
 * [Em construção](../wiki)
