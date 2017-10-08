@@ -15,13 +15,12 @@ A restrição que o projeto enfrenta é a distância entre os membros e sua comu
 ### Requisitos para aprovação do projeto
 Para o sucesso ser atingido, é necessário que seja entregue o projeto com as funcionalidades descritas até o final da matéria, funcionando com a integração com o shippable e que tenha seus critérios de aceitação de teste e cobertura. Além disso o veredito do professor é um grande indicador que o projeto foi um sucesso.
 
-## Gerente de projeto
-Gerente do Projeto Designado: A equipe dividiu a função em partes iguais.
-Nível de Autoridade: 
-* Irá controlar as atividades da sprint.
-* Irá controlar o backlog do produto.
-* Fazer reuniões e revisões a cada sprint.
-* Outros ainda serão identificados.
+## Papéis e responsabilidades 
+O projeto será planejado e executado utilizando o framework Scrum, uma vez dito isso papeis tradicionais "desaparecem" em lugar de 3 papeis que o Scrum utiliza para o seu funcionamento, esses são:
+- Product Owner
+- Scrum Master
+- Scrum Team
+Esses papéis não serão atribuídos a alguém específico da equipe do projeto, como estabelecido pelo professor esses papéis devem ser rotativos e serão assimilados a cada semana de forma que todos possam "exercer" cada papel e ter um melhor entendimento das funções e responsabilidade.
 
 ## Objetivos do projeto
 O projeto será executada a fim de cumprir as tarefas da matéria Construção de Software e não tem nenhum propósito de mercado, dessa maneira o projeto só tem como objetivo servir de prova que o grupo consegue construir um sistema de acordo com as especificações do professor, mas seus requisitos são baseados em necessidades que os participantes viram e no mercado.
@@ -38,5 +37,3 @@ O cronograma em si está detalhado em sua própria página: [Link](../wiki/crono
 
 ### Recursos pré-designados
 O projeto se baseara na metodologia ágil Scrum, e suas entregas são mediantes aos sprint’s que serão executados com supervisão do professor.
-
-
