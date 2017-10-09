@@ -5,7 +5,6 @@
 #### Gestão
 * [Termo de abertura](../wiki/termo-de-abertura)
 * [Gerência de Config.](../wiki/gerência-de-configuração)
-* [Cronograma](../wiki/cronograma)
 ***
 #### Análise
 * [Requisitos](../wiki/especificação-de-requisitos)
