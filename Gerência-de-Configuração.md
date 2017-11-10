@@ -18,6 +18,7 @@
 | Shippable  |    -     |    Ferramenta de integração contínua       |
 | Trello     |    -    |     Ferramenta para auxílio de acompanhamento das atividades      |
 | Whatsapp   |    -    |     Ferramenta de comunicação      |
+| Astah   |    -    |     Ferramenta para criar documentação uml     |
 
 
 
